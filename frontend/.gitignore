@@ -1,0 +1,31 @@
+# Dipendenze
+node_modules/
+
+# Variabili d'ambiente (mai committare)
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+
+# Log
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# TypeScript
+*.tsbuildinfo
+
+# File temporanei
+*.tmp
+*.temp
